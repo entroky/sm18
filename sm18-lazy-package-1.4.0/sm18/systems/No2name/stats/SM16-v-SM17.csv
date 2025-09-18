@@ -1,0 +1,10 @@
+Date, Element No, Used interval, SM16 Interval (new), SM17 Interval (new), SM17/SM16 Interval ratio, R (SM16), R (SM17)(exp), R (SM17), Grade, Success, abs RM16, abs RM17 (expected), abs RM17 (predicted), abs R-Metric, sqr R-Metric, Title,
+Sep 07 2025 18:36:31,4,7,2,1,0.55,0.688,0.782,0.782,2,0,0.6877,0.7823,0.7823,-0.0946,-0.1391,Which is the first biopharmaceutical product made using recombinant Technology ?
+Sep 07 2025 18:36:37,5,7,2,1,0.5,0.674,0.779,0.779,2,0,0.6738,0.7785,0.7785,-0.1047,-0.1521,When was the first biopharmaceutical drug insulin made ?
+Sep 07 2025 18:36:46,7,7,24,18,0.73,0.662,0.775,0.775,4,1,0.3385,0.2253,0.2253,0.1132,0.0638,What does steptomycin does ?
+Sep 13 2025 19:06:34,4,6,10,19,1.87,0.781,0.53,0.53,4,1,0.2185,0.4697,0.4697,-0.2512,-0.1729,Which is the first biopharmaceutical product made using recombinant Technology ?
+Sep 13 2025 19:06:41,5,6,12,20,1.69,0.802,0.53,0.634,5,1,0.1976,0.4697,0.3665,-0.1689,-0.0953,When was the first biopharmaceutical drug insulin made ?
+Sep 13 2025 19:06:46,6,13,44,16,0.37,0.66,0.618,0.618,4,1,0.3401,0.3824,0.3824,-0.0423,-0.0306,When was Penicillin made available ?
+Sep 13 2025 19:07:15,7,6,21,45,2.15,0.984,0.981,0.981,3,1,0.0157,0.0188,0.0188,-0.0031,-0.0001,What does steptomycin does ?
+Sep 14 2025 11:59:51,17,1,3,9,3,0.967,0.962,0.962,5,1,0.0329,0.0381,0.0381,-0.0052,-0.0004,Does FDA practice of licensing over approval of biologics have any consequences ?
+Sep 14 2025 11:59:57,3,1,3,2,0.56,0.966,0.961,0.961,5,1,0.0343,0.0386,0.0386,-0.0043,-0.0003,Do we consider a peptide as Biopharmaceutical Drug product ?

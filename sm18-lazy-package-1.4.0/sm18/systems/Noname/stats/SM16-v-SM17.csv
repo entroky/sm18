@@ -1,0 +1,110 @@
+Date, Element No, Used interval, SM16 Interval (new), SM17 Interval (new), SM17/SM16 Interval ratio, R (SM16), R (SM17)(exp), R (SM17), Grade, Success, abs RM16, abs RM17 (expected), abs RM17 (predicted), abs R-Metric, sqr R-Metric, Title,
+Feb 24 2025 09:12:09,29,2,3,3,0.89,0.957,0.978,0.978,3,1,0.0432,0.0222,0.0222,0.021,0.0014,:  [.] At the networking event_ he told a lighthearted joke to break the ice.
+Feb 24 2025 09:12:38,50,2,3,3,1.16,0.961,0.978,0.978,3,1,0.039,0.0224,0.0224,0.0166,0.001,:  To initiate conversation or interaction in order to ease tension in a social situation. At the networking event_ he told a lighthearted joke to [.]
+Feb 24 2025 09:12:59,61,2,3,2,0.65,0.964,0.977,0.977,3,1,0.0357,0.0227,0.0227,0.013,0.0008,:  [.] Losing his job was a blessing in disguise_ as it pushed him toward a more fulfilling career.
+Feb 24 2025 09:13:08,89,2,3,3,1.03,0.967,0.977,0.977,3,1,0.033,0.023,0.023,0.0101,0.0006,Losing his job was a [.]_ as it pushed him toward a more fulfilling career.
+Feb 24 2025 09:14:06,88,2,3,1,0.47,0.969,0.977,0.977,3,1,0.0309,0.0232,0.0232,0.0076,0.0004,:  [.]. Her comment about the budget cuts hit the nail on the head.
+Feb 24 2025 09:14:19,18,2,3,3,1.09,0.971,0.976,0.976,3,1,0.0291,0.0236,0.0236,0.0055,0.0003,:  [.]. I_ve shared all the necessary details_ so now the ball is in your court.
+Feb 24 2025 09:14:30,87,2,3,5,1.59,0.972,0.976,0.976,3,1,0.0275,0.0238,0.0238,0.0037,0.0002,:  It is now your responsibility or turn to take action. I_ve shared all the necessary details_ so now the b[.].
+Feb 24 2025 09:15:36,63,2,2,4,1.81,0.898,0.976,0.976,2,0,0.8982,0.9762,0.9762,-0.078,-0.1461,:  Feeling ill or unwell. He_s feeling [.]and decided to stay home today.
+Feb 24 2025 09:16:13,145,2,1,3,2.73,0.866,0.983,0.983,2,0,0.8664,0.9828,0.9828,-0.1164,-0.2153,:  Very common or of little value. These souvenirs are a [.]in most tourist spots.
+Feb 24 2025 09:16:33,9,2,4,3,0.77,0.864,0.982,0.982,3,1,0.1359,0.0178,0.0178,0.118,0.0181,:  [.]. Break a leg tonight at your show!
+Feb 24 2025 09:16:48,140,2,5,5,0.99,0.868,0.982,0.982,4,1,0.1324,0.0178,0.0178,0.1146,0.0172,:  [.] His constant complaining was driving everyone up the wall.
+Feb 24 2025 09:17:43,74,2,4,2,0.48,0.873,0.974,0.974,3,1,0.1269,0.0255,0.0255,0.1014,0.0154,:  [.]. She accidentally spilled the beans about the surprise party.
+Feb 24 2025 09:19:02,13,2,1,2,1.66,0.858,0.98,0.98,1,0,0.8584,0.9804,0.9804,-0.122,-0.2243,:  To join others in doing something that is currently popular or fashionable. After the product received rave reviews_ many customers[.]
+Feb 24 2025 09:23:41,168,2,1,1,1,0.857,0.982,0.982,2,0,0.8568,0.9816,0.9816,-0.1248,-0.2295,:  To overwork or exhaust oneself by doing too much_ often by staying up late and getting up early. She_s been [.]to finish her thesis.
+Feb 24 2025 10:06:10,25,2,4,2,0.39,0.855,0.978,0.978,3,1,0.1448,0.0219,0.0219,0.1229,0.0205,:  [.]. After the product received rave reviews_ many customers jumped on the bandwagon.
+Feb 24 2025 15:46:27,7,1,1,1,1.11,0.924,1,1,2,0,0.924,0.9998,0.9998,-0.0758,-0.1458,:  To summarize or get to the point quickly. [.]_ they decided to cancel the event.
+Feb 24 2025 15:47:20,13,1,1,1,1.23,0.923,0.999,0.997,2,0,0.9233,0.9988,0.9968,-0.0735,-0.1411,:  To join others in doing something that is currently popular or fashionable. After the product received rave reviews_ many customers[.]
+Feb 24 2025 15:48:05,14,1,2,2,0.99,0.923,1,0.999,3,1,0.0774,0.0002,0.0013,0.0762,0.006,:  To be very expensive. That designer handbag [.]
+Feb 24 2025 15:48:28,16,1,1,2,1.77,0.922,1,0.999,2,0,0.9219,0.9998,0.9987,-0.0768,-0.1475,:  Said when a person being discussed appears unexpectedly. [.]—there_s Mark now!
+Feb 24 2025 15:48:45,32,1,2,2,1.22,0.921,1,0.998,3,1,0.0787,0.0002,0.002,0.0767,0.0062,:  To suddenly start discussing something unrelated to the main topic. During the meeting_ he [.] about his hobby.
+Feb 24 2025 15:49:40,46,1,2,5,2.55,0.921,1,0.998,3,1,0.0793,0.0002,0.002,0.0773,0.0063,:  To describe something exactly right or to do something precisely. Her comment about the budget cuts [.].
+Feb 24 2025 15:49:48,47,1,2,2,1.12,0.92,1,0.998,3,1,0.0798,0.0003,0.002,0.0778,0.0064,:  To reveal a secret or disclose confidential information. She accidentally [.]about the surprise party.
+Feb 24 2025 15:50:02,50,1,2,54,27.15,0.92,1,1,3,1,0.0803,0.0000,0.0000,0.0803,0.0065,:  To initiate conversation or interaction in order to ease tension in a social situation. At the networking event_ he told a lighthearted joke to [.]
+Feb 24 2025 15:50:49,55,1,2,2,1.16,0.919,1,0.998,4,1,0.0808,0.0003,0.002,0.0788,0.0065,:  To destroy relationships or opportunities_ often irreversibly. After the heated debate_ he realized he had [.] with several colleagues.
+Feb 24 2025 15:51:01,63,1,2,1,0.7,0.919,0.998,0.997,3,1,0.0813,0.0016,0.0034,0.0779,0.0066,:  Feeling ill or unwell. He_s feeling [.]and decided to stay home today.
+Feb 24 2025 15:51:20,64,1,1,1,1,0.918,1,0.998,2,0,0.9182,0.9997,0.998,-0.0798,-0.1529,:  In a risky or precarious situation. After his mistakes_ he was really[.] with his boss.
+Feb 24 2025 15:51:54,70,1,1,2,2.16,0.918,1,0.998,1,0,0.9178,0.9997,0.9975,-0.0797,-0.1526,:  To try very hard to help or please someone. The customer service team [.]to resolve the issue.
+Feb 24 2025 15:52:13,87,1,2,43,21.68,0.917,1,1,3,1,0.0826,0.0000,0.0000,0.0826,0.0068,:  It is now your responsibility or turn to take action. I_ve shared all the necessary details_ so now the b[.].
+Feb 24 2025 18:19:50,119,1,1,1,1,0.917,0.997,0.996,1,0,0.917,0.997,0.9959,-0.0789,-0.151,:  To be in trouble or facing difficult circumstances. He [.] for missing the deadline.
+Feb 24 2025 18:20:50,120,1,3,3,1.15,0.917,0.997,0.996,3,1,0.0833,0.003,0.0042,0.0791,0.0069,:  A way to wish someone good luck_ especially before a performance. [.]tonight at your show!
+Feb 25 2025 09:30:45,7,1,2,5,2.55,0.927,0.925,0.774,3,1,0.0728,0.0749,0.2262,-0.1534,-0.0459,:  To summarize or get to the point quickly. [.]_ they decided to cancel the event.
+Feb 25 2025 10:49:12,93,2,4,2,0.57,0.86,0.981,0.98,3,1,0.1397,0.0195,0.0201,0.1196,0.0191,:  To be in a difficult situation with no good options.  She was [.] when choosing between two bad job offers.
+Feb 25 2025 10:49:31,13,1,2,7,3.31,0.93,0.92,0.955,3,1,0.0697,0.0802,0.0455,0.0242,0.0028,:  To join others in doing something that is currently popular or fashionable. After the product received rave reviews_ many customers[.]
+Feb 25 2025 10:49:51,64,1,2,2,0.79,0.934,0.92,0.96,3,1,0.0665,0.0799,0.04,0.0265,0.0028,:  In a risky or precarious situation. After his mistakes_ he was really[.] with his boss.
+Feb 25 2025 10:52:19,100,2,2,1,0.5,0.873,0.979,0.978,2,0,0.8726,0.9791,0.9784,-0.1058,-0.1958,:  In the same difficult or challenging situation as others. With the new budget cuts_ [.].
+Feb 25 2025 10:52:31,89,2,7,55,7.84,0.871,0.998,0.998,5,1,0.1285,0.002,0.002,0.1265,0.0165,Losing his job was a [.]_ as it pushed him toward a more fulfilling career.
+Feb 25 2025 10:52:55,95,2,1,1,1,0.87,0.979,0.989,1,0,0.8705,0.9791,0.9891,-0.1187,-0.2207,:  To start something energetically and successfully from the very beginning. On his first day at the company_ he [.]
+Feb 25 2025 10:57:58,92,2,5,4,0.75,0.869,0.979,0.99,4,1,0.1306,0.021,0.0103,0.1202,0.0169,:  Something that is very easy to do. The math test was a [.]for him.
+Feb 25 2025 10:58:07,104,2,5,4,0.82,0.868,0.979,0.99,4,1,0.1315,0.021,0.0103,0.1212,0.0172,:  To put in extra effort beyond what is expected. He always[.]to ensure his clients are happy.
+Feb 25 2025 10:58:23,119,1,2,2,1.06,0.934,0.93,0.949,3,1,0.0663,0.0704,0.0513,0.0149,0.0018,:  To be in trouble or facing difficult circumstances. He [.] for missing the deadline.
+Feb 25 2025 10:58:43,98,2,2,1,0.5,0.873,0.979,0.99,1,0,0.873,0.979,0.9897,-0.1166,-0.2172,:  To reveal a secret carelessly or by mistake. He [.] about the surprise trip.
+Feb 26 2025 08:38:27,7,1,5,5,0.95,0.951,0.95,0.95,5,1,0.0489,0.0497,0.0497,-0.0008,-0.0001,:  To summarize or get to the point quickly. [.]_ they decided to cancel the event.
+Feb 26 2025 08:38:41,93,1,4,30,7.38,0.981,0.997,0.997,4,1,0.0193,0.0028,0.0028,0.0165,0.0004,:  To be in a difficult situation with no good options.  She was [.] when choosing between two bad job offers.
+Feb 26 2025 08:38:48,13,1,7,2,0.34,0.951,0.956,0.956,5,1,0.0489,0.0436,0.0436,0.0054,0.0005,:  To join others in doing something that is currently popular or fashionable. After the product received rave reviews_ many customers[.]
+Feb 26 2025 08:39:10,64,1,2,3,1.27,0.951,0.956,0.964,4,1,0.0489,0.0437,0.0361,0.0128,0.0011,:  In a risky or precarious situation. After his mistakes_ he was really[.] with his boss.
+Feb 26 2025 08:39:46,100,1,2,6,2.96,0.936,0.909,0.963,3,1,0.0641,0.0912,0.0368,0.0273,0.0028,:  In the same difficult or challenging situation as others. With the new budget cuts_ [.].
+Feb 26 2025 08:39:55,89,1,55,36,0.65,0.99,0.997,0.997,5,1,0.0097,0.0026,0.0026,0.0071,0.0001,Losing his job was a [.]_ as it pushed him toward a more fulfilling career.
+Feb 26 2025 08:40:12,95,1,2,2,1.2,0.938,0.909,0.966,4,1,0.0617,0.0912,0.0337,0.0279,0.0027,:  To start something energetically and successfully from the very beginning. On his first day at the company_ he [.]
+Feb 26 2025 08:40:27,92,1,4,27,6.85,0.985,0.997,0.997,5,1,0.0145,0.0028,0.0033,0.0112,0.0002,:  Something that is very easy to do. The math test was a [.]for him.
+Feb 26 2025 08:40:35,104,1,4,31,7.63,0.985,0.997,0.997,5,1,0.0145,0.0028,0.0033,0.0112,0.0002,:  To put in extra effort beyond what is expected. He always[.]to ensure his clients are happy.
+Feb 26 2025 09:44:01,119,1,2,1,0.5,0.943,0.954,0.954,1,0,0.9431,0.954,0.954,-0.0109,-0.0207,:  To be in trouble or facing difficult circumstances. He [.] for missing the deadline.
+Feb 26 2025 09:44:35,98,1,1,3,3.06,0.911,0.905,0.968,2,0,0.9107,0.9049,0.9676,-0.0568,-0.1067,:  To reveal a secret carelessly or by mistake. He [.] about the surprise trip.
+Feb 26 2025 09:50:55,108,3,10,16,1.58,0.754,0.955,0.983,4,1,0.2459,0.0453,0.0173,0.2286,0.0602,:  Just at the last possible moment. She submitted her report in the [.]
+Feb 26 2025 09:51:10,112,3,7,7,0.95,0.754,0.955,0.984,3,1,0.2463,0.0453,0.0163,0.23,0.0604,:  To persevere despite difficulties. Even when things got tough_ he told his team to[.]
+Feb 26 2025 09:51:59,106,3,1,2,2.41,0.753,0.955,0.985,1,0,0.7533,0.9547,0.9845,-0.2312,-0.4018,:  To pursue a mistaken or misguided course of action. If you think I_m to blame_ you_re [.]
+Feb 26 2025 09:52:11,102,3,11,6,0.57,0.753,0.955,0.788,5,1,0.247,0.0453,0.2116,0.0354,0.0162,:  To enjoy the advantages of two very different things at the same time. Working part-time gives her the [.]—time with her family and a career.
+Feb 26 2025 09:52:50,114,3,1,1,1,0.753,0.955,0.835,1,0,0.7526,0.9547,0.8355,-0.0829,-0.1316,:  To take on more than one can manage. She realized she had [.]by accepting two major projects at once.
+Feb 26 2025 09:53:38,117,3,7,1,0.18,0.752,0.955,0.731,3,1,0.2478,0.0454,0.269,-0.0212,-0.0109,:  To do something in a cheaper or easier way that may compromise quality. [.]during construction_ and now the building has issues.
+Feb 26 2025 09:54:19,14,2,3,44,14.56,0.916,0.993,0.993,3,1,0.0841,0.0067,0.0068,0.0772,0.007,:  To be very expensive. That designer handbag [.]
+Feb 26 2025 09:54:29,16,2,3,11,3.82,0.829,0.831,0.949,3,1,0.1709,0.1687,0.0508,0.1201,0.0266,:  Said when a person being discussed appears unexpectedly. [.]—there_s Mark now!
+Feb 26 2025 09:54:44,32,2,4,34,8.52,0.916,0.993,0.993,4,1,0.0841,0.0067,0.0068,0.0772,0.007,:  To suddenly start discussing something unrelated to the main topic. During the meeting_ he [.] about his hobby.
+Feb 26 2025 09:55:14,47,2,3,35,11.51,0.916,0.993,0.993,3,1,0.0841,0.0067,0.0068,0.0772,0.007,:  To reveal a secret or disclose confidential information. She accidentally [.]about the surprise party.
+Feb 26 2025 09:55:34,134,3,11,2,0.18,0.754,0.955,0.772,5,1,0.2463,0.0454,0.228,0.0183,0.0087,:  Extremely expensive. That new car [.]
+Feb 26 2025 09:55:42,55,2,6,43,7.15,0.932,0.993,0.993,5,1,0.0678,0.0067,0.0068,0.061,0.0046,:  To destroy relationships or opportunities_ often irreversibly. After the heated debate_ he realized he had [.] with several colleagues.
+Feb 26 2025 09:55:55,63,2,5,2,0.45,0.916,0.771,0.771,5,1,0.0841,0.2289,0.2289,-0.1448,-0.0453,:  Feeling ill or unwell. He_s feeling [.]and decided to stay home today.
+Feb 26 2025 09:56:05,132,3,1,3,2.58,0.753,0.955,0.802,1,0,0.7533,0.9546,0.8015,-0.0482,-0.0749,:  Alert_ efficient_ and quick to understand or react. She_s really [.]when it comes to managing her projects.
+Feb 26 2025 09:56:19,70,2,3,5,1.73,0.835,0.831,0.953,4,1,0.1646,0.1686,0.0474,0.1171,0.0248,:  To try very hard to help or please someone. The customer service team [.]to resolve the issue.
+Feb 26 2025 09:56:26,126,3,11,2,0.16,0.763,0.955,0.736,5,1,0.2371,0.0454,0.2644,-0.0273,-0.0137,:  A lighthearted way of saying someone has died. Sadly_ his old dog finally [.]
+Feb 26 2025 09:56:34,128,3,11,2,0.22,0.762,0.955,0.763,5,1,0.2376,0.0454,0.2373,0.0003,0.0002,:  To joke or tease someone. Don_t worry about his wild stories; he_s just [.]
+Feb 26 2025 09:56:50,124,3,1,1,1,0.762,0.955,0.784,1,0,0.762,0.9546,0.7845,-0.0224,-0.0347,:  Used to indicate that something will never happen. He_ll clean his room [.]
+Feb 26 2025 09:57:13,136,3,11,3,0.29,0.761,0.955,0.736,5,1,0.2385,0.0454,0.2642,-0.0257,-0.0129,:  The final event in a series that causes one to finally give in. Missing the deadline was [.]that made him resign.
+Feb 26 2025 09:57:27,122,3,1,1,1,0.761,0.955,0.756,1,0,0.7611,0.9546,0.7563,0.0049,0.0074,:  To remain cheerful in difficult circumstances. Despite the setbacks_ she [.]
+Feb 26 2025 09:57:55,141,3,1,3,2.75,0.761,0.955,0.716,2,0,0.7606,0.9546,0.7159,0.0447,0.066,:  To irritate or annoy someone greatly. His constant complaining was [.]
+Feb 26 2025 09:58:07,145,3,7,8,1.21,0.76,0.765,0.884,3,1,0.2398,0.2346,0.1157,0.1241,0.0441,:  Very common or of little value. These souvenirs are a [.]in most tourist spots.
+Feb 26 2025 09:58:23,139,3,7,8,1.14,0.76,0.955,0.68,3,1,0.2401,0.0454,0.3199,-0.0798,-0.0447,:  To release pent-up energy or stress. He went for a run after work [.]
+Feb 26 2025 09:58:38,143,3,10,3,0.31,0.76,0.955,0.7,4,1,0.2405,0.0455,0.2996,-0.0591,-0.0319,:  To take credit for someone else_s idea or preempt them. She [.]by announcing the news before he could.
+Feb 27 2025 11:44:08,114,1,2,6,3.06,0.914,0.893,0.842,3,1,0.0863,0.1067,0.1577,-0.0714,-0.0174,:  To take on more than one can manage. She realized she had [.]by accepting two major projects at once.
+Feb 27 2025 13:49:55,119,1,2,3,1.48,0.92,0.887,0.866,3,1,0.0803,0.1128,0.1344,-0.0541,-0.0116,:  To be in trouble or facing difficult circumstances. He [.] for missing the deadline.
+Feb 27 2025 15:29:30,120,3,8,29,3.68,0.877,0.989,0.989,5,1,0.1234,0.0108,0.0109,0.1125,0.0151,:  A way to wish someone good luck_ especially before a performance. [.]tonight at your show!
+Feb 27 2025 15:30:45,122,1,2,6,2.83,0.921,0.878,0.888,5,1,0.0792,0.1217,0.1121,-0.0329,-0.0063,:  To remain cheerful in difficult circumstances. Despite the setbacks_ she [.]
+Feb 27 2025 15:30:52,154,4,14,7,0.49,0.719,0.924,0.566,5,1,0.2811,0.0759,0.4341,-0.153,-0.1094,:  A small_ visible part of a much larger problem or issue. The complaint was only [.]regarding the system failures.
+Feb 27 2025 15:31:09,124,1,2,3,1.64,0.922,0.878,0.895,5,1,0.0784,0.1217,0.1052,-0.0267,-0.0049,:  Used to indicate that something will never happen. He_ll clean his room [.]
+Feb 27 2025 15:31:31,160,4,1,1,1.48,0.721,0.924,0.604,1,0,0.7213,0.9241,0.6038,0.1175,0.1557,:  To go to bed or sleep. After a long day_ he was ready to [.]
+Feb 27 2025 15:31:59,173,4,10,4,0.42,0.721,0.924,0.558,3,1,0.2794,0.0759,0.4419,-0.1624,-0.1172,:  To search thoroughly or exhaust all possibilities. The detective [.] in his investigation.
+Feb 27 2025 15:33:21,148,4,14,9,0.63,0.72,0.924,0.597,5,1,0.2802,0.0759,0.4031,-0.1229,-0.084,:  To give up or surrender. After several unsuccessful attempts_ he finally [.]
+Feb 27 2025 15:33:45,158,4,14,4,0.31,0.719,0.924,0.626,5,1,0.2809,0.0759,0.3737,-0.0928,-0.0607,:  To be extremely happy or elated. She was [.]after receiving the job offer.
+Feb 27 2025 15:34:33,162,4,1,1,1,0.718,0.924,0.651,2,0,0.7183,0.924,0.6508,0.0675,0.0925,:  To use up all of one’s money or to be extremely expensive. Renovating that old house could[.]if you_re not careful.
+Feb 27 2025 15:34:42,150,4,14,5,0.38,0.718,0.924,0.614,5,1,0.2822,0.076,0.3861,-0.1039,-0.0694,:  To risk everything on a single venture or plan. Investing all your savings in one stock is [.]
+Feb 27 2025 15:34:56,156,4,1,3,2.58,0.717,0.924,0.637,2,0,0.717,0.924,0.637,0.0801,0.1084,:  A small event that has been exaggerated out of proportion.  The argument turned out to be nothing more than [.].
+Feb 27 2025 15:35:27,166,4,10,7,0.73,0.716,0.924,0.603,3,1,0.2835,0.076,0.3971,-0.1136,-0.0773,:  To start over again after a failure or setback. Our initial design failed_ so [.]
+Feb 27 2025 15:35:56,168,4,14,11,0.81,0.716,0.635,0.818,5,1,0.2843,0.365,0.1818,0.1025,0.0478,:  To overwork or exhaust oneself by doing too much_ often by staying up late and getting up early. She_s been [.]to finish her thesis.
+Feb 27 2025 15:36:10,164,4,1,1,1,0.715,0.924,0.624,1,0,0.7151,0.924,0.6244,0.0907,0.1215,:  To become chaotic or uncontrollable. The meeting [.]when everyone started arguing at once.
+Feb 27 2025 15:36:17,175,4,14,4,0.32,0.715,0.924,0.594,5,1,0.2854,0.076,0.4064,-0.121,-0.0837,:  To get to the point without wasting time on details. Let_s[.]and discuss the main problem.
+Feb 28 2025 16:21:51,13,2,6,6,1.05,0.947,0.929,0.968,5,1,0.0526,0.0714,0.0324,0.0202,0.0017,:  To join others in doing something that is currently popular or fashionable. After the product received rave reviews_ many customers[.]
+Feb 28 2025 16:21:59,164,1,2,6,2.79,0.92,0.897,0.853,5,1,0.0797,0.103,0.1471,-0.0674,-0.0153,:  To become chaotic or uncontrollable. The meeting [.]when everyone started arguing at once.
+Feb 28 2025 16:22:05,191,5,18,5,0.29,0.66,0.899,0.527,5,1,0.3404,0.1008,0.4725,-0.1321,-0.1074,Can I use both At-About ?
+Jun 01 2025 18:24:42,113,60,127,320,2.52,0.024,0.007,0.501,3,1,0.9762,0.9931,0.4992,0.477,0.7038,Reynolds number
+Jun 01 2025 18:26:56,121,26,2,3,1.7,0.201,0.113,0.554,2,0,0.2007,0.1129,0.5543,-0.3536,-0.267,What is find [-H] ?
+Jun 01 2025 18:27:04,42,26,2,2,0.76,0.181,0.117,0.634,2,0,0.1811,0.1174,0.6336,-0.4526,-0.3687,What is find [-L] ?
+Jun 01 2025 18:27:13,87,26,67,93,1.39,0.258,0.142,0.681,4,1,0.7418,0.8582,0.3193,0.4225,0.4483,What does -P does ?
+Jun 01 2025 18:27:16,102,18,53,49,0.93,0.433,0.217,0.708,4,1,0.5673,0.7831,0.2917,0.2756,0.2367,Child: 2025:05:14 18:19:25: MFK
+Jul 28 2025 14:49:37,121,57,80,201,2.52,0.137,0.003,0.833,4,1,0.8628,0.9975,0.1666,0.6963,0.7168,What is find [-H] ?
+Jul 28 2025 14:49:39,42,57,82,196,2.39,0.142,0.003,0.833,4,1,0.8582,0.9975,0.1666,0.6917,0.7088,What is find [-L] ?
+Jul 28 2025 14:49:41,102,57,176,88,0.5,0.927,0.906,0.906,4,1,0.073,0.0941,0.0941,-0.021,-0.0035,Define Biopharmaceuticals ?
+Jul 28 2025 14:56:54,102,1,3,116,38.53,0.982,1,1,4,1,0.0183,0,0,0.0183,0.0003,Define Biopharmaceuticals ?
+Jul 28 2025 14:56:57,124,1,2,1,0.5,0.968,1,0.997,4,1,0.0316,0.0004,0.0033,0.0283,0.001,What does -P does ?
+Jul 28 2025 15:09:36,63,1,2,1,0.5,0.968,0.999,0.996,4,1,0.0317,0.001,0.0035,0.0281,0.001,What is the primary form of hereditary information storage in all cells on Earth today?
+Jul 28 2025 15:30:20,164,1,2,3,1.5,0.968,0.998,0.996,3,1,0.0318,0.0022,0.004,0.0278,0.001,Name the four types of monomers that consistently compose DNA polymer chains.
+Jul 28 2025 15:30:32,92,1,2,1,0.5,0.968,0.998,0.996,3,1,0.0319,0.0022,0.004,0.0279,0.001,How does a DNA template dictate the selection of monomers for a new strand during synthesis?

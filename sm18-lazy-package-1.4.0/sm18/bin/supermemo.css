@@ -1,0 +1,176 @@
+/*
+  Modern SuperMemo Theme
+  ----------------------
+  - Fonts: Lexend for headings, Inter for body text.
+  - Colors: A refined palette using CSS variables for easy changes.
+  - Spacing: Uses 'rem' units and consistent spacing for better rhythm.
+  - Style: Minimalist approach with clean lines and generous whitespace.
+*/
+
+/* 1. FONT IMPORT (from Google Fonts) */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Lexend:wght@500;700&display=swap');
+
+/* 2. THEME VARIABLES (customize colors and spacing here) */
+:root {
+    /* Color Palette */
+    --color-text: #1F2937; /* Very dark gray for text */
+    --color-text-muted: #6B7280; /* Lighter gray for secondary text */
+    --color-bg: #F9FAFB; /* Off-white background */
+    --color-primary: #4F46E5; /* Indigo for links and accents */
+    --color-primary-muted: #E0E7FF; /* Light indigo for highlights */
+    --color-border: #E5E7EB; /* Light gray for borders */
+
+    /* SuperMemo Specific Colors */
+    --color-cloze-text: #9A3412; /* Dark orange */
+    --color-cloze-bg: #FEF3C7; /* Pale yellow */
+    --color-highlight-text: #14532D; /* Dark green */
+    --color-highlight-bg: #DCFCE7; /* Pale green */
+    --color-search-text: #1E40AF; /* Dark blue */
+    --color-search-bg: #DBEAFE; /* Pale blue */
+
+    /* Typography & Spacing */
+    --font-body: 'Inter', sans-serif;
+    --font-heading: 'Lexend', sans-serif;
+    --spacing-unit: 1rem; /* Base spacing unit (1rem = 16px) */
+}
+
+/* 3. GLOBAL STYLES */
+BODY {
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 1.125rem; /* 18px for better readability */
+    line-height: 1.6;
+    font-weight: 400;
+}
+
+html {
+    height: 100%;
+    width: 100%;
+    overflow: hidden;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+/* 4. TYPOGRAPHY & LINKS */
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-heading);
+    color: var(--color-text);
+    font-weight: 700;
+    line-height: 1.2;
+    margin: calc(var(--spacing-unit) * 2) 0 var(--spacing-unit);
+    border-bottom: none; /* Cleaner look without borders */
+}
+
+h1 { font-size: 2.25rem; }
+h2 { font-size: 1.875rem; }
+h3 { font-size: 1.5rem; }
+h4 { font-size: 1.25rem; }
+
+strong {
+    font-weight: 600; /* Bolder weight from the imported font */
+}
+
+a:link, a:active {
+    color: var(--color-primary) !important;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+a:visited { color: #818CF8 !important; } /* Lighter version of primary */
+a:hover { text-decoration: underline !important; }
+
+/* 5. SUPERMEMO CORE ELEMENTS */
+.Cloze,
+.clozed {
+    background-color: var(--color-cloze-bg);
+    color: var(--color-cloze-text);
+    font-weight: 600;
+    padding: 0.1em 0.3em;
+    border-radius: 4px;
+}
+
+.Highlight {
+    background-color: var(--color-highlight-bg);
+    color: var(--color-highlight-text);
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 0.1em 0.3em;
+}
+
+.SearchHighlight {
+    background-color: var(--color-search-bg);
+    color: var(--color-search-text);
+    font-weight: 600;
+    border-radius: 4px;
+    padding: 0.1em 0.3em;
+}
+
+.Reference {
+    background-color: #F3F4F6; /* Muted gray background */
+    color: var(--color-text-muted);
+    font-size: 0.875rem;
+    padding: var(--spacing-unit);
+    border-radius: 6px;
+    margin-top: calc(var(--spacing-unit) * 2);
+    display: block;
+}
+
+.Ignore {
+    opacity: 0.3; /* Modern way to hide text while keeping it in the DOM */
+}
+.Ignore a { pointer-events: none; }
+
+
+/* 6. TABLES, LISTS, and CODE */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: calc(var(--spacing-unit) * 2) auto;
+    font-size: 1rem;
+}
+th, td {
+    text-align: left;
+    padding: calc(var(--spacing-unit) * 0.75) var(--spacing-unit);
+    border-bottom: 1px solid var(--color-border); /* Horizontal lines only */
+}
+th {
+    font-family: var(--font-heading);
+    font-weight: 500;
+    color: var(--color-text-muted);
+    background-color: #F3F4F6;
+}
+
+ul, ol {
+    padding-left: calc(var(--spacing-unit) * 1.5);
+    margin: var(--spacing-unit) 0;
+}
+li {
+    margin-bottom: calc(var(--spacing-unit) / 2);
+}
+
+PRE, CODE {
+    font-family: 'Fira Code', 'Source Code Pro', monospace;
+    background: #111827; /* Dark background for code */
+    color: #E5E7EB;
+    border-radius: 6px;
+}
+PRE {
+    padding: var(--spacing-unit);
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+CODE {
+    font-size: 0.9em;
+    padding: 0.2em 0.4em;
+    font-weight: 400;
+}
+
+/* 7. PART-OF-SPEECH HIGHLIGHTING */
+.noun, .NN, .NNS, .NNP, .NNPS { color: #2563EB; } /* Blue */
+.pronoun, .PRP, .PRP$, .WP, .WRB, .DT { color: #7C3AED; } /* Violet */
+.verb, .VB, .VBG, .VBD, .VBZ, .VBN, .VBP, .MD { color: #059669; } /* Green */
+.adjective, .JJ, .JJR, .JJS { color: #D97706; } /* Amber */
+.adverb, .RB, .RBR, .RBS { color: #9333EA; } /* Purple */
+.preposition, .IN, .TO, .conjunction, .CC { color: #DB2777; } /* Pink */
+.interjection, .UH { color: #DC2626; font-weight: 600; } /* Red */

@@ -1,0 +1,74 @@
+q: What is incremental reading used for?  
+a: Reading and learning from thousands of articles (www.super-memory.com/help/read.htm)  
+
+q: How can you see the function of a menu item in SuperMemo?  
+a: Select it, and its description will be displayed in the status bar.  
+
+q: What is the name of a collection of elements in SuperMemo?  
+a: SuperMemo collection  
+
+q: How do you make a copy of a SuperMemo collection?  
+a: Select "File" -> "Copy collection" (or press Ctrl+Shift+C).  
+
+q: How do you recover a SuperMemo collection if its files are damaged?  
+a: Select "File" -> "Repair collection" (or press Ctrl+F12).  
+
+q: How do you search for a specific text throughout a SuperMemo collection?  
+a: Press Ctrl+F (shortcut for "Find Elements").  
+
+q: At what stage of the learning process does incremental reading accelerate?  
+a: Understanding  
+
+q: How do you add an article to SuperMemo for incremental reading?  
+a: 1. Copy the article to the clipboard. 2. Press Ctrl+N to paste.  
+
+q: How can you swap the question and answer?  
+a: Press Ctrl+Shift+S  
+
+q: How do you import an article from Wikipedia?  
+a: 1. Open the article in Internet Explorer. 2. Use Ctrl+Shift+W.  
+
+q: How do you introduce daily questions into the SuperMemo learning process?  
+a: Choose "Remember."  
+
+q: How can you always bring up the "Question of the Day" dialog?  
+a: Select "Help" -> "Question of the Day."  
+
+q: What do you need SuperMemo for?  
+a: To learn fast and remember things for life.  
+
+q: What is the main learning technique used by SuperMemo to ensure you never forget your knowledge?  
+a: Review (through Spaced Repetition).  
+
+q: How does SuperMemo know when you are likely to forget?  
+a: By understanding memory and studying how your memory works.  
+
+q: How do you ensure that you remember certain facts?  
+a: Organize them into SuperMemo.  
+
+q: What is the name of an individual piece of knowledge stored in SuperMemo?  
+a: Element (displayed in the Element window).  
+
+q: How do you delete the currently displayed element in SuperMemo?  
+a: Press the Del key.  
+
+q: How do you add a new element to SuperMemo?  
+a: Select "Add New" (or press Alt+A).  
+
+q: How do you study the elements stored in SuperMemo?  
+a: Select "Learn" (or press Ctrl+L).  
+
+q: Where can you find answers to all user-submitted questions about SuperMemo?  
+a: Check the SuperMemo Wiki: https://supermemopedia.com  
+
+q: How do you see the function of a given button in SuperMemo?  
+a: Hover the mouse pointer over the button.  
+
+q: How do you add an image to a SuperMemo element?  
+a: 1. Copy the image to the clipboard. 2. Paste it into SuperMemo using Ctrl+V or Shift+Ins.  
+
+q: How do you add a SOUND component to a SuperMemo element?  
+a: Select "Edit" -> "Add Components" -> "Sound."  
+
+q: How do you ensure that a given element appearance is used every time you add a new element?  
+a: Use a TEMPLATE: Save as Default (after creating the new look).  

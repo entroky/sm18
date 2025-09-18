@@ -1,0 +1,12 @@
+SuperMemo Report
+   Activity: Operation: increase priority in elements
+   Collection: c:\sm18-lazy-package-1.4.0\sm18-lazy-package-1.4.0\sm18\systems\noname
+   Date: Monday, July 28, 2025, 2:56:07 PM
+   SuperMemo 18 (Build 18.05, Oct 29, 2020)
+
+
+Process completed at 2:56:07 PM in 00:00:00 sec (Monday, July 28, 2025)
+
+NO ERRORS (Operation: increase priority in elements)
+
+____________________________________________________________

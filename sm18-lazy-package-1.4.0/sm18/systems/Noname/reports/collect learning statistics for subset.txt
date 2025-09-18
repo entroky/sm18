@@ -1,0 +1,12 @@
+SuperMemo Report
+   Activity: Operation: collect learning statistics for elements
+   Collection: c:\sm18-lazy-package-1.4.0\sm18-lazy-package-1.4.0\sm18\systems\noname
+   Date: Friday, February 28, 2025, 4:22:44 PM
+   SuperMemo 18 (Build 18.05, Oct 29, 2020)
+
+
+Process completed at 4:22:44 PM in 00:00:00 sec (Friday, February 28, 2025)
+
+NO ERRORS (Operation: collect learning statistics for elements)
+
+____________________________________________________________
